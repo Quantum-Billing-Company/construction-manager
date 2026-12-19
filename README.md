@@ -2,7 +2,7 @@
 
 A management app for construction companies and contractors on Android and Windows, for one engineer or a company with several. It runs fully offline: clients, projects, site reports, quotations and invoices stay in a database on the phone, tablet or PC.
 
-**Website:** https://quantum-billing-company.github.io/construction-manager/ · [Privacy policy](https://quantum-billing-company.github.io/construction-manager/privacy.html)
+**Website:** https://codejq.github.io/app-policies/quantum-construction/ · [Privacy policy](https://codejq.github.io/app-policies/quantum-construction/privacy.html)
 
 **Languages:** English and العربية (right-to-left), for the screens and for every printout.
 
