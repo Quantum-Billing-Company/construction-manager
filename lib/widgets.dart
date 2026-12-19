@@ -221,7 +221,12 @@ class KV extends StatelessWidget {
     final st = TextStyle(fontWeight: bold ? FontWeight.bold : null, color: color, fontSize: bold ? 16 : null);
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 3),
-      child: Row(children: [Expanded(child: Text(k, style: st)), Text(v, style: st)]),
+      // A long value (a client or project name) wraps instead of overflowing.
+      child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Expanded(flex: 2, child: Text(k, style: st)),
+        const SizedBox(width: 12),
+        Flexible(flex: 3, child: Text(v, style: st, textAlign: TextAlign.end)),
+      ]),
     );
   }
 }

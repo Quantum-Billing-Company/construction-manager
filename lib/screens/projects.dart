@@ -662,11 +662,15 @@ class _ProjectScreenState extends State<ProjectScreen> {
             ]),
             const SizedBox(height: 12),
             Row(children: [
-              Text('${tr('progress')}: ${app.number(p.progress)}%', style: const TextStyle(fontWeight: FontWeight.bold)),
-              const Spacer(),
+              Expanded(
+                child: Text('${tr('progress')}: ${app.number(p.progress)}%',
+                    style: const TextStyle(fontWeight: FontWeight.bold)),
+              ),
               if (planned != null)
-                Text('${tr('planned')}: ${app.number(planned.roundToDouble())}%',
-                    style: TextStyle(color: behind ? cs.error : cs.outline)),
+                Flexible(
+                  child: Text('${tr('planned')}: ${app.number(planned.roundToDouble())}%',
+                      textAlign: TextAlign.end, style: TextStyle(color: behind ? cs.error : cs.outline)),
+                ),
             ]),
             const SizedBox(height: 6),
             ClipRRect(
