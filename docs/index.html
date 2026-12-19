@@ -338,7 +338,6 @@ const SHOTS = [
   ['schedule', 'Schedule', 'الجدول'],
   ['inspections', 'Tests and inspections', 'الاختبارات والفحوصات'],
   ['clients', 'Clients', 'العملاء'],
-  ['reports', 'Reports', 'التقارير'],
 ];
 const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const shot = (dir, f, c) => el('figure', {},
@@ -418,7 +417,7 @@ lb.addEventListener('touchend', e => {
 });
 
 
-const AVAIL = [];
+const AVAIL = ["ar-home", "ar-projects", "ar-project", "ar-site_report", "ar-quotations", "ar-schedule", "ar-inspections", "ar-clients", "en-home", "en-projects", "en-project", "en-site_report", "en-quotations", "en-schedule", "en-inspections", "en-clients"];
 {
   const q = new URLSearchParams(location.search).get('lang');
   let saved = null; try { saved = localStorage.getItem('qcm_lang'); } catch (e) {}
