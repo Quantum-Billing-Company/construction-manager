@@ -1,0 +1,49 @@
+Quantum Construction is free construction management for a contractor with one engineer or a company with several. It works fully offline: projects, site reports, quotations and invoices stay in a database on your phone, tablet or PC. Arabic and English, for the screens and for every printout.
+
+PROJECTS
+• Project code, client, location, type, status, engineer, start and planned end, contract value and building permit
+• Progress against the time already used, with a warning when a project falls behind or passes its end date
+• One screen per project: site reports, tests and inspections, invoices, costs, quotations and bookings
+• Contract value, invoiced, left to invoice, collected, retention held, costs and profit at a glance
+
+DAILY SITE REPORTS
+• Weather, workers, engineers, equipment, hours, temperature, concrete poured and progress
+• Work done, materials, problems and delays, safety and the plan for the next day
+• Printed on A4 with your letterhead and signature areas; book the next site visit from the report
+
+QUOTATIONS (BILL OF QUANTITIES)
+• Lines with unit, quantity and rate, from your own rate book or typed
+• Discount, VAT, validity and terms; print on A4 or send by WhatsApp
+• Mark as sent, accepted or rejected, start the project from an accepted quotation, or invoice it
+
+TESTS AND INSPECTIONS
+• Material tests (concrete cubes, slump, compaction…) and inspections (rebar, MEP, municipality…)
+• Print the request, enter passed or failed with the result, and print the result
+
+BILLING AND RETENTION
+• Progress invoices as a percent of the contract, materials with stock, equipment hire and services
+• Retention held back by the client on each invoice, released at handover
+• A4 invoices and 80 mm or 58 mm receipts with your logo
+
+SCHEDULE
+• Site visits, meetings, inspections, deliveries and handovers, by engineer, with warnings for double bookings
+• Confirmations and reminders by WhatsApp or email, with your own wording
+
+SAUDI ARABIA (ZATCA)
+• Simplified tax invoices with the QR code
+• Phase 2 (Fatoora): connect with an OTP, invoices are signed on the device and reported
+
+REPORTS
+• Projects (contract, billing, cost, profit), engineers, clients and quotation win rate, schedule, tests, retention, and financial, tax, expense, purchase and stock reports, with PDF export
+
+ALSO
+• Purchases from suppliers and subcontractors, and expenses, charged to a project
+• Engineers and staff with daily rates and commissions
+• Backup and restore of the whole database to one file
+• Also available for Windows
+
+PRIVATE BY DESIGN
+• No accounts, no ads, no tracking
+• Your records stay on your device; they leave it only when you print, share, back up or report an invoice to ZATCA
+
+Need branches, accounting or more users? See Quantum Billing (quantum-billing.com), from the same team.
